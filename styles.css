@@ -1,0 +1,79 @@
+body{
+    margin: 0px;
+}
+html{
+    scroll-behavior: smooth;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    width: 100%;
+    position: fixed;
+    background-color: rgb(107, 112, 121);
+}
+.banner{
+    padding: 10px;
+    background-color: gray;
+}
+
+nav{
+    padding: 10px 20px;
+}
+nav a{
+    padding: 5px 15px;
+    text-decoration: none;
+}
+
+section.home{
+    height: 800px;
+    background-size:cover;
+    background-repeat: repeat;
+    background-attachment: fixed;
+    background-image:url("Yog.png");
+}
+.containerHome{
+    width: 100%;
+    margin-left: 10px;
+    padding-top: 25px;
+}
+
+section.about {
+   height: 800px;
+}
+.containerAbout{
+    width: 50%;
+    margin: auto;
+    padding: 50px 20px;
+    text-align: center;
+    & img{
+         width:100px;
+    }
+}
+section.profile{
+    height: 800px;
+    padding-top: 50px;
+}
+.cardProfile{
+    background-color: rgb(193, 181, 179);
+    padding: 15px;
+    width:300px;
+    margin: auto;
+    text-align: center;
+}
+img{
+    width:100%;
+}
+.medsos{
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    height:40px;
+    padding-top:5px;
+}
+.medsos a{
+    text-decoration: none;
+    padding: 10px 10px;
+    font-size: 24px;
+}
